@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>A Letter for You</title>
+    <link rel="stylesheet" href="1.css" />
+  </head>
+  <body>
+    <div class="intro" id="introText">
+      I hope you'll read this, <br> even if you're very angry with me.
+    </div>
+    <button class="btn" onclick="showLetter()">Read it</button>
+
+    <div class="letter" id="letterBox">
+      <p id="typedText"></p>
+      <button id="nextBtn" class="ios-btn" onclick="goNext()">Next ➜</button>
+    </div>
+
+    <audio autoplay loop hidden>
+      <source src="assets/backsound2.mp4" type="audio/mpeg">
+    </audio>
+
+    <script src="6.js"></script>
+  </body>
+</html>

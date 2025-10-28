@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simulasi Notifikasi</title>
+  <link rel="stylesheet" href="3.css" />
+</head>
+<body>
+
+<a href="javascript:history.back()" class="back-button">⬅ Kembali</a>
+
+  
+  <!-- Notifikasi awal -->
+  <div class="notification" onclick="showAlert()">
+    <img src="assets/ravi.jpg" alt="foto" />
+    <div class="text">
+      <strong>Ravi My Future BF</strong>
+      <p>maaf yaa sayanggkuu cintakuuu</p>
+    </div>
+    <span class="time">6:09 AM</span>
+  </div>
+
+  <!-- Alert Box (sembunyi dulu) -->
+  <div class="alert-box" id="alertBox">
+    <h3>beneran maafin aku yaaa?</h3>
+    <p>nanti aku beliin Iphone 18protol</p>
+    <div class="actions">
+      <a href="3.html">gmw</a>
+      <!-- <a href="#">Iyaa</a>  PAKE INI ATAU BWHNYA -->
+       <a href="4.html" onclick="window.location.href='4.html'">mww</a>
+
+    </div>
+  </div>
+
+  <script>
+    function showAlert() {
+  const box = document.getElementById("alertBox");
+  box.classList.add("show");
+}
+
+    
+  
+
+
+  </script>
+</body>
+</html>

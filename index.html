@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+
+    
+
+  <div class="container">
+    <img src="assets/airavi.jpg" alt="Background" class="bg" />
+    
+    <div class="overlay">
+      <img src="emang km gisel.png" alt="" class="heading-img" />
+      
+      <div class="login-box">
+        <h2>WARNING</h2>
+        <form id="loginForm">
+          <label for="nickname">Username</label>
+          <input type="text" id="nickname" name="nickname" required />
+
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" required />
+
+          <button type="submit"><span>🔒</span>Login</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function (e) {
+      e.preventDefault(); // Cegah reload
+
+      const nickname = document.getElementById("nickname").value.trim().toLowerCase();
+      const password = document.getElementById("password").value.trim();
+
+      if (nickname === "ravi" && password === "sayangkamu") {
+        window.location.href = "1.html"; // arahkan ke halaman baru
+      } else {
+        alert("Nama atau Password yang kamu masukin salah, kamu bukan Aira ya?? udah ku bilang web ini cuma buat ceweku yg paling cantik");
+      }
+    });
+  </script>
+</body>
+</html>
+
